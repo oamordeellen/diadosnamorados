@@ -1,0 +1,152 @@
+
+.music-container{
+    display:flex;
+    gap:30px;
+    color:white;
+}
+
+.player{
+    width:350px;
+    background:#754262;
+    border-radius:20px;
+    padding:20px;
+}
+
+.cover img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+#playBtn{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+.lyrics-panel{
+    width:300px;
+}
+
+.line{
+    padding:10px;
+    color:#1b0113;
+}
+
+.active{
+    color:#33022c;
+    font-weight:bold;
+}
+
+
+:root{
+    --line-height: 40px;
+}
+
+.line{
+    height:var(--line-height);
+    line-height:var(--line-height);
+}
+
+.lyrics-panel{
+    height:calc(var(--line-height) * 10);
+    overflow:hidden;
+}
+audio{
+    height: 0;
+    width: 0;
+}
+#botoesmusica{
+    position: relative;
+}
+.player-controls{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+/* Barra de progresso */
+#progress{
+    position: absolute;
+    bottom: calc(50% + 45px); /* distância acima do botão */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 6px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 999px;
+    background: #dfe7ec;
+}
+
+/* Trilha da barra */
+#progress::-webkit-slider-runnable-track{
+    height: 6px;
+    border-radius: 999px;
+    background: linear-gradient(
+        to right,
+        #ff99b6,
+        #b3d4ff
+    );
+}
+
+/* Indicador */
+#progress::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #ff99b6;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    transition: transform .2s ease;
+}
+
+#progress::-webkit-slider-thumb:hover{
+    transform: scale(1.15);
+}
+
+/* Firefox */
+#progress::-moz-range-track{
+    height: 6px;
+    border-radius: 999px;
+    background: #dfe7ec;
+}
+
+#progress::-moz-range-thumb{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #ff99b6;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+/* Botão */
+#playBtn{
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#7cb7ff,#ff99b6);
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    position: relative;
+}
+
+#playBtn:hover{
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 12px 24px #af697d;
+}
+
+#playBtn:active{
+    transform: scale(.95);
+}

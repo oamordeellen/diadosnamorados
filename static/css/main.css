@@ -1,0 +1,49 @@
+body{
+    background-color: #CCE890;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+main{
+    background-color: #F5C6EA;
+    height: 80vh;
+    width: 80vw;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    border-radius: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.opção{
+    color: #F5C6EA;
+    background-color: #754262;
+    height: 5rem;
+    border-radius: 1rem;
+    margin: 0.5rem;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 15rem;
+}
+.voltar{
+    height: 2rem;
+    width: 2rem;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+
+}
